@@ -1,0 +1,29 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# datasets
+robot_humanml_data/
+Robot_humanml_data_v2/
+Robot_humanml_data_v2.tar.gz
+data/
+datasets/cache/
+
+# weights/checkpoints
+checkpoints/
+weights/
+*.ckpt
+*.pth
+*.pt
+*.safetensors
+
+# outputs/logs
+nohup.out
+*.log
+*.out
+
+# numpy outputs
+*.npz
+
+
